@@ -7,4 +7,8 @@
     <RootNamespace>Sistema_Livraria</RootNamespace>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Views\Livro\" />
+  </ItemGroup>
+
 </Project>
